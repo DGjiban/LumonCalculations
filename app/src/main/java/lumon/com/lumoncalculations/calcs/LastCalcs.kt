@@ -133,8 +133,8 @@ fun LastCalcsScreen(navController: NavController, appViewModel: AppViewModel) {
                                             Text("Delete")
                                         }
                                     }
-                                    Text("Inputs: ${rec.inputs.joinToString { "%.4f".format(it) }}")
-                                    Text("Result: ${"%.4f".format(rec.result)}")
+                                    Text("Inputs: ${rec.inputs.joinToString { "%.2f".format(it) }}")
+                                    Text("Result: ${"%.2f".format(rec.result)}")
                                 }
                             }
                         }

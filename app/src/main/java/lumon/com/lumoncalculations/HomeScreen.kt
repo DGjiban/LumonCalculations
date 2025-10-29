@@ -52,7 +52,7 @@ fun HomeScreen(navController: NavController) {
             colors = ButtonDefaults.buttonColors(containerColor = lumonBlue),
             modifier = Modifier.fillMaxWidth()
         ) {
-            Text("Calc 1", color = Color.White)
+            Text("Right Triangle", color = Color.White)
         }
 
         Button(
